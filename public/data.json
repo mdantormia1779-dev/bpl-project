@@ -1,0 +1,22 @@
+[
+  { "id": 1, "image": "https://i.pravatar.cc/300?img=1", "title": "Shakib Al Hasan", "country": "Bangladesh", "position": "All Rounder", "batting": "Left Hand Bat", "price": 80000, "bpl_team": "Dhaka Dominators" },
+  { "id": 2, "image": "https://i.pravatar.cc/300?img=2", "title": "Tamim Iqbal", "country": "Bangladesh", "position": "Batsman", "batting": "Left Hand Bat", "price": 70000, "bpl_team": "Fortune Barishal" },
+  { "id": 3, "image": "https://i.pravatar.cc/300?img=3", "title": "Mushfiqur Rahim", "country": "Bangladesh", "position": "Wicket Keeper", "batting": "Right Hand Bat", "price": 65000, "bpl_team": "Khulna Tigers" },
+  { "id": 4, "image": "https://i.pravatar.cc/300?img=4", "title": "Mahmudullah Riyad", "country": "Bangladesh", "position": "All Rounder", "batting": "Right Hand Bat", "price": 60000, "bpl_team": "Chattogram Challengers" },
+  { "id": 5, "image": "https://i.pravatar.cc/300?img=5", "title": "Andre Russell", "country": "West Indies", "position": "All Rounder", "batting": "Right Hand Bat", "price": 100000, "bpl_team": "Comilla Victorians" },
+  { "id": 6, "image": "https://i.pravatar.cc/300?img=15", "title": "Chris Gayle", "country": "West Indies", "position": "Batsman", "batting": "Left Hand Bat", "price": 90000, "bpl_team": "Rangpur Riders" },
+  { "id": 7, "image": "https://i.pravatar.cc/300?img=7", "title": "Rashid Khan", "country": "Afghanistan", "position": "Bowler", "batting": "Right Hand Bat", "price": 95000, "bpl_team": "Comilla Victorians" },
+  { "id": 8, "image": "https://i.pravatar.cc/300?img=8", "title": "Faf du Plessis", "country": "South Africa", "position": "Batsman", "batting": "Right Hand Bat", "price": 85000, "bpl_team": "Khulna Tigers" },
+  { "id": 9, "image": "https://i.pravatar.cc/300?img=9", "title": "Shoaib Malik", "country": "Pakistan", "position": "All Rounder", "batting": "Right Hand Bat", "price": 75000, "bpl_team": "Fortune Barishal" },
+  { "id": 10, "image": "https://i.pravatar.cc/300?img=10", "title": "Mohammad Nabi", "country": "Afghanistan", "position": "All Rounder", "batting": "Right Hand Bat", "price": 70000, "bpl_team": "Chattogram Challengers" },
+  { "id": 11, "image": "https://i.pravatar.cc/300?img=11", "title": "Mustafizur Rahman", "country": "Bangladesh", "position": "Bowler", "batting": "Left Hand Bat", "price": 65000, "bpl_team": "Dhaka Dominators" },
+  { "id": 12, "image": "https://i.pravatar.cc/300?img=12", "title": "Taskin Ahmed", "country": "Bangladesh", "position": "Bowler", "batting": "Right Hand Bat", "price": 60000, "bpl_team": "Rangpur Riders" },
+  { "id": 13, "image": "https://i.pravatar.cc/300?img=13", "title": "Litton Das", "country": "Bangladesh", "position": "Wicket Keeper", "batting": "Right Hand Bat", "price": 70000, "bpl_team": "Comilla Victorians" },
+  { "id": 14, "image": "https://i.pravatar.cc/300?img=14", "title": "David Miller", "country": "South Africa", "position": "Batsman", "batting": "Left Hand Bat", "price": 85000, "bpl_team": "Fortune Barishal" },
+  { "id": 15, "image": "https://i.pravatar.cc/300?img=15", "title": "Sunil Narine", "country": "West Indies", "position": "All Rounder", "batting": "Left Hand Bat", "price": 95000, "bpl_team": "Comilla Victorians" },
+  { "id": 16, "image": "https://i.pravatar.cc/300?img=16", "title": "Alex Hales", "country": "England", "position": "Batsman", "batting": "Right Hand Bat", "price": 80000, "bpl_team": "Rangpur Riders" },
+  { "id": 17, "image": "https://i.pravatar.cc/300?img=17", "title": "Imad Wasim", "country": "Pakistan", "position": "All Rounder", "batting": "Left Hand Bat", "price": 70000, "bpl_team": "Khulna Tigers" },
+  { "id": 18, "image": "https://i.pravatar.cc/300?img=18", "title": "Wanindu Hasaranga", "country": "Sri Lanka", "position": "All Rounder", "batting": "Right Hand Bat", "price": 90000, "bpl_team": "Chattogram Challengers" },
+  { "id": 19, "image": "https://i.pravatar.cc/300?img=19", "title": "Quinton de Kock", "country": "South Africa", "position": "Wicket Keeper", "batting": "Left Hand Bat", "price": 85000, "bpl_team": "Dhaka Dominators" },
+  { "id": 20, "image": "https://i.pravatar.cc/300?img=20", "title": "Jos Buttler", "country": "England", "position": "Wicket Keeper", "batting": "Right Hand Bat", "price": 100000, "bpl_team": "Rangpur Riders" }
+]
